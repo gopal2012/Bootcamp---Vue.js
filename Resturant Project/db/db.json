@@ -5,6 +5,44 @@
       "name": "gopal",
       "email": "gopal",
       "password": "gopal"
+    },
+    {
+      "id": "9617",
+      "name": "gopal",
+      "email": "gopal@gmail.com",
+      "password": "1234"
+    },
+    {
+      "id": "245e",
+      "name": "gopi",
+      "email": "gopi@test.com",
+      "password": "1234"
+    }
+  ],
+  "restaurant": [
+    {
+      "id": "1",
+      "name": "The Golden Spoon",
+      "contact": "+1-415-555-0123",
+      "address": "123 Market St, San Francisco, CA, USA"
+    },
+    {
+      "id": "2",
+      "name": "Spice Route Kitchen",
+      "contact": "+91-22-4000-1234",
+      "address": "7 Colaba Causeway, Mumbai, India"
+    },
+    {
+      "id": "3",
+      "name": "La Trattoria Verde",
+      "contact": "+39-06-5550-123",
+      "address": "Via delle Rose 18, Rome, Italy"
+    },
+    {
+      "id": "4",
+      "name": "Sakura Bento House",
+      "contact": "+81-3-5550-8899",
+      "address": "2-4-1 Ginza, Tokyo, Japan"
     }
   ]
 }

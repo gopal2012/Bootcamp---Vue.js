@@ -1,9 +1,9 @@
 <template>
   <header class="header">
     <nav class="nav">
-      <a href="/">Home</a>
-      <a href="/add-restaurant">Add Restaurant</a>
-      <a href="/update-restaurant">Update Restaurant</a>
+      <router-link to="/">Home</router-link>
+      <router-link to="/add">Add Restaurant</router-link>
+
       <a v-on:click="logout">Logout</a>
     </nav>
   </header>
@@ -11,14 +11,14 @@
 
 <script>
 export default {
-    name: 'Header',
-    methods: {
-        logout(){
-            localStorage.clear();
-            this.$router.push({name:'LogIn'})
-        }
-    }
-}
+  name: "Header",
+  methods: {
+    logout() {
+      localStorage.clear();
+      this.$router.push({ name: "LogIn" });
+    },
+  },
+};
 </script>
 
 <style scoped>
